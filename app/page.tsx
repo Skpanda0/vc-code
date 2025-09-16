@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
+import { db } from "@/lib/db";
 
-export default function Home() {
+export default async function Home() {
   return (
     <div>
       <Button>
